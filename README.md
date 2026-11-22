@@ -6,3 +6,4 @@ Autor: Mikołaj Kruczek
 |---|---|---|
 | 01 | [Palmer Penguins: wykresy rozrzutu](01-palmer-penguins/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DownDev/elementy-sztucznej-inteligencji/blob/main/01-palmer-penguins/palmer-penguins.ipynb) |
 | 02 | [Iris: klasyfikacja](02-iris/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DownDev/elementy-sztucznej-inteligencji/blob/main/02-iris/iris.ipynb) |
+| 03 | [Iris: grupowanie](03-iris-clustering/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DownDev/elementy-sztucznej-inteligencji/blob/main/03-iris-clustering/iris-clustering.ipynb) |
